@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+
+    <listeners>
+        <listener class-name="day46_Listerners.myListener" />
+    </listeners>
+
+    <test name="ChromeTest">
+        <classes>
+            <class name="day46_Listerners.a_testclass" />
+        </classes>
+    </test>
+
+</suite>

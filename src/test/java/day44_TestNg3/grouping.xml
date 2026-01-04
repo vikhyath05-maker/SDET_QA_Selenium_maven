@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	<test thread-count="5" name="Test">
+
+	<groups>
+		<run>
+			<include name="sanity" />
+			<include name="Functional" />
+			<include name="Regression" />
+		</run>
+
+		</groups>
+		<classes>
+			<class name="day44_TestNg3.A3_PaymentTest" />
+			<class name="day44_TestNg3.A1_dependsOnMethodsScripts" />
+			<class name="day44_TestNg3.A3_SignupTest" />
+			<class name="day44_TestNg3.A2_LoginTest" />
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->

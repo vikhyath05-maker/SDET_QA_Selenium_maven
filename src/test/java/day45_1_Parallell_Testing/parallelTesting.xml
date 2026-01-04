@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite" thread-count="5" parallel="tests">
+
+	<test name="ChromeTest">
+		<parameter name="browser" value="chrome" />
+		<parameter name="url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+		<classes>
+			<class name="day45_1_Parallell_Testing.ParamTest" />
+		</classes>
+	</test>
+	
+	<test name="EdgeTest">
+		<parameter name="browser" value="edge" />
+		<parameter name="url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+		<classes>
+			<class name="day45_1_Parallell_Testing.ParamTest" />
+		</classes>
+	</test>
+	
+		
+	<test name="FirefoxTest">
+		<parameter name="browser" value="edge" />
+		<parameter name="url" value="https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"/>
+		<classes>
+			<class name="day45_1_Parallell_Testing.ParamTest" />
+		</classes>
+	</test>
+
+</suite>

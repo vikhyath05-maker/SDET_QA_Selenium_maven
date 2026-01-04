@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="day42_TestNg1.NewTest"/>
+      <class name="day42_TestNg1.NewTest2"/>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="day42_TestNg1.NewTest"/>
+      <class name="day42_TestNg1.NewTest2"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
